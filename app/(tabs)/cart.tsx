@@ -8,4 +8,3 @@ const Cart = () => {
         </View>
     )
 }
-export default Cart

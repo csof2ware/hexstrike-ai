@@ -1,9 +1,5 @@
 import {View, Text} from 'react-native'
-
-import {Navigator, Redirect} from "expo-router";
-import Slot = Navigator.Slot;
-import Interceptors from "undici-types/interceptors";
-import redirect = Interceptors.redirect;
+import { Redirect, Slot} from "expo-router";
 
 export default function _Layout() {
 
